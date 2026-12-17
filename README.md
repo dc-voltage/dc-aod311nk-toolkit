@@ -2,6 +2,16 @@
 
 > **Disclaimer:** This repository is provided strictly for **educational, authorized security research, and personal hardware administration** on devices you own or are explicitly authorized to test.
 
+## Screenshots
+
+| Nokia FWAG Overview (5G SA Connected) | Jio 5G SA Speedtest |
+|---|---|
+| ![Nokia Overview](assets/nokia_overview.png) | ![Jio 5G Speedtest](assets/speedtest_jio_5g.png) |
+
+| Access Control (LAN) | Access Control (WAN) |
+|---|---|
+| ![Access Control LAN](assets/access_control_lan.png) | ![Access Control WAN](assets/access_control_wan.png) |
+
 ## Device Overview
 
 | Component | Details |
@@ -18,6 +28,7 @@
 
 ```text
 dc-aod311nk-toolkit/
+├── assets/                # Redacted WebUI & Speedtest screenshots
 ├── dc_aod311nk_setup.sh   # Idempotent POSIX /bin/sh deployment & persistence script
 ├── README.md              # Architecture, methodology, findings & usage guide
 └── .gitignore             # Excludes logs, backups, keys, and device dumps
