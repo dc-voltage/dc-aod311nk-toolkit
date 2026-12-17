@@ -57,13 +57,6 @@ dc-aod311nk-toolkit/
 
 ---
 
-## Tools & Utilities Used
-
-- **On-Device:** `ssh`, `cfgcli`, `ri_host`, `QCMAP_ConnectionManager`, `lighttpd`, `iptables`/`ip6tables`, `/dev/smd11` AT interface, `netstat`, `brctl`
-- **Reverse Engineering & Analysis:** `strings`, `grep`, `readelf`/`nm`, Ghidra, Angular bundle inspection (`/webs/web_whw/chunk-*.js`), `tcpdump`, `nmap`
-
----
-
 ## Key Security & Firmware Findings
 
 - **WebUI `/webs/` Shell Scripts & CGIs:**
